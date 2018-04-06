@@ -9,9 +9,10 @@ This software module is incharge of communicating with different devices, for ex
 The module currently runs on top of UDP.
 
 ## Control
-
+This software module is for controlling the satellite tendency so it would turn towards earth's surface at any moment.
+The module uses the Magnetometer and Gyro modules and uses the scale conversion and the Field to Current conversion modules.
 ## Field
-
+This module is used in order to create a virtual field of a certain type (mainly circular or bipolar in the near future).
 ## Gyro
 This hardware module is incharge of reading gyro data from the mpu9250 sensor. We have it because our magnetometer sensor also came with an gyro so a module was written for it in case we would want to monitor the acceleration as well.  
 
